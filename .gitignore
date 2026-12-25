@@ -1,2 +1,4 @@
 renewal/img/*.png
 .DS_Store
+# 引き継ぎメモは公開しない（mainに入れるとサイトから読めるため。正本は Mothership-lab 003 outputs/harmony_output/site/）
+[Hh][Aa][Nn][Dd][Oo][Ff][Ff]*.md
